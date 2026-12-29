@@ -1,60 +1,60 @@
-# Youtube-downloader
- This a own project trying to get youtube videos without go to a page weird or using api key, etc. Just search your video or with the id
+# Video-Downloader
+
+This is my own project to download videos without going to a weird page or using an API key. Just paste the link, or search the video on YouTube.
+
+It works with YouTube, Kick, Instagram, TikTok, Twitch, X (Twitter) and [many more platforms](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md).
 
 ## Installation
 
-To install the project, follow these steps:
+You need [Node.js](https://nodejs.org) 22 or newer and [ffmpeg](https://ffmpeg.org/download.html) (on Mac: `brew install ffmpeg`).
 
-1. Clone the repository to your local machine.
-        ```
-        git clone https://github.com/kikf/Youtube-downloader.git
-        ```
+```
+git clone https://github.com/kikf/Video-Downloader.git
+cd Video-Downloader
+npm install
+```
 
-2. Navigate to the project directory.
-        ```
-        cd youtube-downloader
-        ```
-
-3. Install the required dependencies.
-        ```
-        npm install
-        ```
+The first time you run it, it downloads [yt-dlp](https://github.com/yt-dlp/yt-dlp), the tool that does the downloads.
 
 ## Usage
 
-To use the project, follow these steps:
+Open the menu:
 
-1. Run the application.
-        ```
-        node .
-        ```
+```
+node .
+```
 
-2. Open a menu. And select what you want
+- **Download from a link**: paste one or more links from any platform. If the link is a profile or a playlist, you choose which videos you want (it shows the first 50).
+- **Search a YouTube video**: write any title, choose the video and confirm.
+- **Search on bulk**: the same, but you can choose several videos.
+- **Settings**: video (mp4) or only audio (mp3), maximum quality, and the browser login to use.
+- **Update yt-dlp**: platforms change often. If one stops working, try this first.
 
-![Menu principal](img/Menu.png)
+Or give the links directly, without the menu:
 
-3. First option you can find any video just with the title, write any title and it will search videos.
+```
+node . "https://www.tiktok.com/@user/video/123" "https://kick.com/user/clips/clip_123"
+```
 
-![Searcher video](/img/videosearch.png)
-![Selection the video](/img/selection.png)
+The videos are saved in the `videos` folder.
 
-4. Confirm if you want download the video or not
+### Private or login-only videos
 
-![confirm](/img/confirm.png)
-![Downloading video](/img/downloading.png)
-![Video downloaded](/img/downloaded.png)
+Some videos, mostly from Instagram, only open with an account. In **Settings** choose the browser where you are logged in and the program will use that session. It is off by default.
 
+### Lives
 
-5. The video will be download on `videos` and enjoy the tool/program :D
+If the link is a live stream, it records until the stream ends or you press Ctrl+C.
 
-![Video downloader](/img/video.png)
+## Tests
 
-Any suggest or fix bug/error please help. This is a small project , so enjoy it :D
+```
+npm test
+```
 
+Any suggestion or bug fix is welcome. This is a small project, so enjoy it :D
 
-On this project are using:
+This project uses:
 
-- [progress-estimator](https://www.npmjs.com/package/progress-estimator)
-- [youtube-dl-exec](https://www.npmjs.com/package/youtube-dl-exec)
-- [propmts](https://www.npmjs.com/package/prompts)
-- [youtube-search-api](https://www.npmjs.com/package/youtube-search-api)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+- [prompts](https://www.npmjs.com/package/prompts)
