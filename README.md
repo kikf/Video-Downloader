@@ -1,4 +1,4 @@
-# Video downloader
+# Video-Downloader
 
 This is my own project to download videos without going to a weird page or using an API key. Just paste the link, or search the video on YouTube.
 
@@ -9,8 +9,8 @@ It works with YouTube, Kick, Instagram, TikTok, Twitch, X (Twitter) and [many mo
 You need [Node.js](https://nodejs.org) 22 or newer and [ffmpeg](https://ffmpeg.org/download.html) (on Mac: `brew install ffmpeg`).
 
 ```
-git clone https://github.com/kikf/Youtube-downloader.git
-cd Youtube-downloader
+git clone https://github.com/kikf/Video-Downloader.git
+cd Video-Downloader
 npm install
 ```
 
